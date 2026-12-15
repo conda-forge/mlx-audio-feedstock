@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.11"
+  version: "0.6.12"
 
 package:
   name: mlx-audio
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mlx-audio/mlx_audio-${{ version }}.tar.gz
-  sha256: cbf3da49a435beaa273cccc193370b77eac7f1340a57f989c28098519dadf676
+  sha256: e0c24feaf3d546688a78a3d748aec18e749a39c7919f6eb7d209291b24d11edd
 
 build:
   number: 0
